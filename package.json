@@ -17,27 +17,27 @@
     "test:vrt:capture": "playwright test"
   },
   "devDependencies": {
-    "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.63.0",
-    "@sveltejs/vite-plugin-svelte": "^7.0.0",
-    "@tailwindcss/vite": "^4.3.0",
-    "@types/cloudflare-turnstile": "^0.2.2",
-    "concurrently": "^10.0.3",
-    "daisyui": "^5.5.20",
-    "eslint": "^10.4.1",
-    "eslint-plugin-svelte": "^3.19.0",
-    "globals": "^17.6.0",
-    "prettier": "^3.8.3",
-    "prettier-plugin-svelte": "^4.1.0",
-    "svelte": "^5.56.2",
-    "svelte-check": "^4.6.0",
-    "tailwindcss": "^4.3.0",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.60.1",
-    "vite": "^8.0.0",
-    "wrangler": "^4.135.0"
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.66.1",
+    "@sveltejs/vite-plugin-svelte": "7.4.0",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/cloudflare-turnstile": "0.2.2",
+    "concurrently": "10.1.0",
+    "daisyui": "5.8.3",
+    "eslint": "10.17.0",
+    "eslint-plugin-svelte": "3.26.0",
+    "globals": "17.15.1",
+    "prettier": "3.10.3",
+    "prettier-plugin-svelte": "4.2.0",
+    "svelte": "5.64.0",
+    "svelte-check": "4.8.2",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.79.0",
+    "vite": "8.4.6",
+    "wrangler": "4.177.0"
   },
   "dependencies": {
-    "valibot": "^1.4.1"
+    "valibot": "1.6.0"
   }
 }
