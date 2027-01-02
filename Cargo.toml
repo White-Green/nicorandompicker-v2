@@ -16,57 +16,57 @@ crate-type = ["cdylib"]
 preview = []
 
 [dependencies]
-arrayvec = "0.7.6"
+arrayvec = "=0.7.9"
 axum = { default-features = false, features = [
   "json",
   "macros",
   "query",
-], version = "0.8.9" }
+], version = "=0.8.9" }
 axum-extra = { default-features = false, features = [
   "cookie-key-expansion",
   "cookie-signed",
-], version = "0.12.6" }
-base64 = "0.23.0"
-brotli = "9.0.0"
-console_error_panic_hook = "0.1.7"
+], version = "=0.12.7" }
+base64 = "=0.23.1"
+brotli = "=9.1.6"
+console_error_panic_hook = "=0.1.7"
 getrandom_0_2 = { default-features = false, features = [
   "js",
-], package = "getrandom", version = "~0.2.17" }
+], package = "getrandom", version = "=0.2.17" }
 getrandom_0_4 = { default-features = false, features = [
   "wasm_js",
-], package = "getrandom", version = "~0.4.2" }
-http = "1.4.1"
-js-sys = "0.3.97"
-nom = "8.0.0"
+], package = "getrandom", version = "=0.4.4" }
+http = "=1.6.0"
+js-sys = "=0.3.109"
+nom = "=8.0.0"
 rand = { default-features = false, features = [
   "std_rng",
   "sys_rng",
   "thread_rng",
-], version = "0.10.1" }
-reqwest = "0.13.4"
-serde = { features = ["derive"], version = "1.0.228" }
-serde_json = "1.0.150"
-serde_urlencoded = "0.7.1"
-thiserror = "2.0.18"
+], version = "=0.10.5" }
+reqwest = "=0.13.6"
+serde = { features = ["derive"], version = "=1.0.230" }
+serde_json = "=1.0.158"
+serde_urlencoded = "=0.7.1"
+thiserror = "=2.0.30"
 time = { default-features = false, features = [
   "formatting",
   "parsing",
   "serde",
   "wasm-bindgen",
-], version = "0.3.47" }
-tower = { default-features = false, features = ["util"], version = "0.5.3" }
+], version = "=0.3.55" }
+tower = { default-features = false, features = ["util"], version = "=0.5.3" }
 tower-http = { default-features = false, features = [
   "cors",
-], version = "0.7.0" }
-tracing = "0.1.44"
-tracing-subscriber = "0.3.23"
-tracing-web = "0.1.3"
-worker = { features = ["axum", "http"], version = "0.10.0" }
+], version = "=0.7.1" }
+tracing = "=0.1.45"
+tracing-subscriber = "=0.3.24"
+tracing-web = "=0.1.4"
+worker = { features = ["axum", "http"], version = "=0.10.0" }
 
 [profile.release]
 opt-level = "s"
 
 [dev-dependencies]
-pollster = "1.0.0"
-proptest = "1.11.0"
-time = { default-features = false, features = ["macros"], version = "0.3.47" }
+pollster = "=1.0.3"
+proptest = "=1.12.0"
+time = { default-features = false, features = ["macros"], version = "=0.3.55" }
